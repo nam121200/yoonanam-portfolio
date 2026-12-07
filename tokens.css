@@ -1,0 +1,39 @@
+/* tokens.css — 04_DESIGN.md와 1:1. 색 · 글자 · 간격은 여기서만 정하고, 모든 HTML과 style.css는 변수만 쓴다.
+   색 6개 이하 · 서체 3종 이하 · 글자 크기는 아래 단계 값만.
+   출처: EZERA Technologies (https://ezeratech.ae/) 계산값 · :root 변수, 2026-12-04 */
+:root {
+  --color-bg: #FFFFFF;
+  --color-ink: #262626;
+  --color-sub: #737373;
+  --color-line: #E6E6E6;
+  --color-panel: #F0ECE6;
+  --color-accent: #2F6DA8;   /* EZERA --nua-blue(210 50% 60%)를 어둡게, 흰 바탕 대비 약 5.4:1 */
+  --color-accent-soft: #E3EDF6; /* 같은 파랑의 옅은 톤 — 첫 화면 움직이는 원 · 지금 위치 바탕에만 (글자색으로 쓰지 않음) */
+  --font-body: "Pretendard", system-ui, sans-serif;
+  --font-head: "Pretendard", system-ui, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;   /* 표지 영문 이름 한 곳에만 · SIL OFL (Google Fonts) — 서체 2종 */
+  --size-display: 1.31;    /* 표지 영문 이름 — 원 반지름의 1.31배 (원과 함께 화면 폭 · 높이에 맞춰 커지고 줄어듦) */
+  --size-cover: clamp(20px, 2.4vw, 32px);   /* 표지 USP (큰 이름 아래라 h1 단계보다 작게) */
+  --weight-black: 800;     /* 레퍼런스 조희정 'SELECTED' · 작업 상세 큰 제목 */
+  --size-work: clamp(48px, 7vw, 112px);   /* 작업 목록 큰 제목 (레퍼런스 값 그대로) */
+  --size-pd: clamp(40px, 6.4vw, 82px);    /* 작업 상세 제목 (레퍼런스 81.92px) */
+  --size-lead: clamp(19px, 2vw, 26px);    /* 작업 상세 개요 문단 (레퍼런스 25.6px) */
+  --color-line-dark: rgba(255, 255, 255, 0.16);   /* 작업 상세 어두운 바탕 위 선 — 흰색의 한 단계 */
+  --flow-width: 4px;     /* 사이트 전체 플로우 라인 굵기 */
+  --color-glass: rgba(255, 255, 255, 0.72);   /* EZERA 반투명 흰 카드 (rgba(255,255,255,.4~.5) 계열) — 바탕의 한 단계로 셈 */
+  --shadow-soft: 0 24px 60px rgba(38, 38, 38, 0.08);
+  --weight-light: 300;   /* EZERA 제목 굵기 300 확인 */
+  --weight-bold: 700;    /* 안내 글자(번호 · 지금 위치 · 강조 낱말) */
+  --size-h1: clamp(36px, 5vw, 68px);   /* EZERA h1 50.7 ~ 큰 단계 100 사이 */
+  --size-h2: clamp(28px, 3.2vw, 44px);   /* EZERA h2 30px → 구역 제목을 크게 (가는 굵기라 키움) */
+  --size-label: 12px;   /* EZERA 작은 영문 라벨 11~12px · 자간 넓게 */
+  --size-h3: 20px;
+  --size-body: 16px;
+  --size-small: 14px;
+  --leading-body: 1.5;   /* 한글 본문 행간 1.5 이상 */
+  --tracking-body: 0;    /* 한글 본문 자간 -0.02em 이상 */
+  --space-section: 80px;
+  --space-item: 16px;
+  --radius: 24px;
+  --max-width: 1280px;
+}

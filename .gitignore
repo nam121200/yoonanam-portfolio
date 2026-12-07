@@ -1,0 +1,6 @@
+# 공개하지 않을 것
+.DS_Store
+Thumbs.db
+desktop.ini
+_review/
+*.md
